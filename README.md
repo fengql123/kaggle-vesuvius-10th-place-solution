@@ -1,3 +1,5 @@
+
+
 # Kaggle Vesuvius Challenge - Ink Detection 10th Place Solution
 
 ### Hardware
@@ -32,6 +34,7 @@ python main.py
 │   ├── weight fold 2
 │   ├── weight fold 3
 │   ├── weight fold 4
+│   ├── weight fold 5
 ```
 5. Change `CFG.exp_name` and `TH` to `"trained"` and the cv threshold shown in output respectively.
 6. Submit to competition
